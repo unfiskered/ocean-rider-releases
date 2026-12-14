@@ -16,4 +16,4 @@ Official update APKs will be available under [Releases](https://github.com/unfis
 
 This repository distributes official APKs and release information. Application source code and private keys are not published here.
 
-Install updates while parked. Release availability here does not mean automatic updating is already supported by your installed version.
+Release availability here does not mean automatic updating is already supported by your installed version.
