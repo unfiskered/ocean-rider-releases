@@ -4,9 +4,9 @@ Official Android releases and release notes for Ocean Rider.
 
 ## Download and support
 
-Ocean Rider is free to download. Donations are optional and help support continued development.
+Ocean Rider is free to download.
 
-**[Support Ocean Rider on Buy Me a Coffee](https://buymeacoffee.com/unfiskered)**
+**Please support the work at [Buy Me a Coffee](https://buymeacoffee.com/unfiskered).**
 
 New users can visit the [Ocean Rider download page](https://buymeacoffee.com/unfiskered/e/596121).
 
